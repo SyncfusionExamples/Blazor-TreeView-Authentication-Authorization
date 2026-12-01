@@ -43,25 +43,20 @@ This sample demonstrates how to integrate the Syncfusion [Blazor TreeView](https
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the repository root.
-
-```bash
-cd Blazor-TreeView-Authentication-Authorization
-```
-
-4. Restore NuGet packages.
-
-```bash
-dotnet restore
-```
-
-5. Run the application.
-
-```bash
-dotnet run
-```
-
-6. Open the local URL displayed in the terminal and verify authentication and TreeView functionality.
+3. Navigate to the directory containing `.csproj` file.
+4. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+5. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+6. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
+7. Register or sign in using the configured Identity authentication system and verify TreeView navigation functionality.
 
 ## Support and Feedback
 
