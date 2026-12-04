@@ -9,12 +9,7 @@ This sample demonstrates how to integrate the Syncfusion [Blazor TreeView](https
 - Uses the Syncfusion TreeView component to display hierarchical navigation data.
 - Integrates ASP.NET Core Identity for user authentication.
 - Includes Identity UI scaffolding under the `Areas/Identity` folder.
-- Configures authentication services through `Program.cs`.
 - Demonstrates secured access patterns within a Blazor Server application.
-- Uses application configuration from `appsettings.json` and `appsettings.Development.json`.
-- Includes shared layouts and application routing through `App.razor` and files in the `Shared` folder.
-- Demonstrates TreeView navigation within an authenticated application workflow.
-- Uses the project file `Authentication.csproj` and solution file `Authentication.sln` for application configuration and execution.
 
 ## Prerequisites
 
